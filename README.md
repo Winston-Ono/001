@@ -16,7 +16,8 @@ Hello, I'm John, very nice to meet you. I'm not like the very real person and I'
 
 <details><summary>Some boundries.</summary>
 <p>
-  
+
+![](https://files.catbox.moe/emkdec.png)
 1. I would love interaction from anyone, the Beatles fandom especially! Though I ask if your character or yourself is representing John Lennon that you please interact cautiously.
 
 2. I also do like my space from time to time. If I'm not openly asking for interaction please assume keeping personal space. The Beatles fandom is always open to C+H however unless stated otherwise in my name.
