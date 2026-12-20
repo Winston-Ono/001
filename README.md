@@ -25,8 +25,7 @@ Hello, I'm John, very nice to meet you. I'm not like the very real person and I'
 </p>
 </details>
 <details><summary>A bit about me.</summary>
-<p>
-![](https://files.catbox.moe/emkdec.png)
+<p>  
   
 1. My name is John. You may call me Lennon or Johnny if you'd like and we're friends.
 
