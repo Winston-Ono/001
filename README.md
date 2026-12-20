@@ -37,4 +37,6 @@ Hello, I'm John, very nice to meet you. I'm not like the very real person and I'
 4. I am quite picky about who I make friends with and talk to regularly. Don't take it personally if you do not make that list.
 </p>
 </details>
-</div><img width="830" height="492" alt="1000027957" src="https://github.com/user-attachments/assets/3279e6e5-b7ab-4c38-9e56-f04d14e12255" />
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/3279e6e5-b7ab-4c38-9e56-f04d14e12255" alt="Alt text" width="400"/>
+</p>
