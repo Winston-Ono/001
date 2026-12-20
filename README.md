@@ -1,8 +1,20 @@
-![](https://pub-78c2c7ab4e714dec801dcb2090634269.r2.dev/library/8805fab39203406494511c235ef21324.png#50x50)
-![](https://pub-78c2c7ab4e714dec801dcb2090634269.r2.dev/library/6d2616a7ac2c4adf816fd3fa2b88fdcb.png#100x100)
+
+<div align="center">
+  <h1>Introduction.</h1>
+  <p>John Lennon</p>
+  </div>
+<p align="center">
+  <img src="https://pub-78c2c7ab4e714dec801dcb2090634269.r2.dev/library/8805fab39203406494511c235ef21324.png" alt="Alt text" width="400"/>
+<img src="https://pub-78c2c7ab4e714dec801dcb2090634269.r2.dev/library/6d2616a7ac2c4adf816fd3fa2b88fdcb.png" alt="Alt text" width="400"/>
+</p>
 
 ---
+<div align="center">
 Hello, I'm John, very nice to meet you. I'm not like the very real person and I'd like to be treated like how any normal person would be.
+</div>
+ㅤ
+<div align="center">
+
 <details><summary>Some boundries.</summary>
 <p>
   
@@ -25,3 +37,4 @@ Hello, I'm John, very nice to meet you. I'm not like the very real person and I'
 4. I am quite picky about who I make friends with and talk to regularly. Don't take it personally if you do not make that list.
 </p>
 </details>
+</div>
