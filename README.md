@@ -34,7 +34,7 @@ Hello, I'm John, very nice to meet you. I'm not like the very real person and I'
 <p>
 <p align="left">
 <img src="https://files.catbox.moe/emkdec.png"/>
-</p> <-- That's me.
+</p> <-- John Lennon.
 
 1. My name is John. You may call me Lennon or Johnny if you'd like and we're friends.
 
