@@ -43,6 +43,7 @@ Hello, I'm John, very nice to meet you. I'm not like the very real person and I'
 3. I use male pronouns and terms. No feminine ones.
 
 4. I am quite picky about who I make friends with and talk to regularly. Don't take it personally if you do not make that list.
+ㅤ
 </p>
 </details>
 </div>
