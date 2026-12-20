@@ -1,9 +1,12 @@
+<p align="center">
+<img width="1080" height="286" alt="1000027965" src="https://github.com/user-attachments/assets/2fb7ec0c-d7bf-48f3-ac80-b4dbbb321275" />
+</p>
+
 <div align="center">
   <h1>Introduction.</h1>
   <p>John Lennon</p>
   </div>
 <p align="center">
-  <img src="https://pub-78c2c7ab4e714dec801dcb2090634269.r2.dev/library/8805fab39203406494511c235ef21324.png" alt="Alt text" width="400"/>
 <img src="https://pub-78c2c7ab4e714dec801dcb2090634269.r2.dev/library/6d2616a7ac2c4adf816fd3fa2b88fdcb.png" alt="Alt text" width="400"/>
 </p>
 
@@ -17,7 +20,6 @@ Hello, I'm John, very nice to meet you. I'm not like the very real person and I'
 <details><summary>Some boundries.</summary>
 <p>
 
-![](https://files.catbox.moe/emkdec.png)
 1. I would love interaction from anyone, the Beatles fandom especially! Though I ask if your character or yourself is representing John Lennon that you please interact cautiously.
 
 2. I also do like my space from time to time. If I'm not openly asking for interaction please assume keeping personal space. The Beatles fandom is always open to C+H however unless stated otherwise in my name.
@@ -27,7 +29,8 @@ Hello, I'm John, very nice to meet you. I'm not like the very real person and I'
 </details>
 <details><summary>A bit about me.</summary>
 <p>  
-  
+
+![](https://files.catbox.moe/emkdec.png)
 1. My name is John. You may call me Lennon or Johnny if you'd like and we're friends.
 
 2. In reality I am a minor so please keep that in mind when you interact with me.
