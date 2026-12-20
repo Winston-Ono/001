@@ -6,3 +6,6 @@ Hello, I'm John, very nice to meet you. I'm not like the very real person and I'
 \
 \
 *I also do like my space from time to time. If I'm not openly asking for interaction please assume keeping personal space.*
+\
+\
+![](https://pub-78c2c7ab4e714dec801dcb2090634269.r2.dev/library/8805fab39203406494511c235ef21324.png)
