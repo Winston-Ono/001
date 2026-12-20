@@ -27,10 +27,15 @@ Hello, I'm John, very nice to meet you. I'm not like the very real person and I'
 3. Being friends on Ponytown does not mean we are automatically best pals outside of the game. There is a line between those two things for me.
 </p>
 </details>
-<details><summary>A bit about me.</summary>
-<p>  
+</div>
 
-![](https://files.catbox.moe/emkdec.png)
+<div align="center">
+<details><summary>A bit about me.</summary>
+<p>
+<p align="left">
+<img src="https://files.catbox.moe/emkdec.png"/>
+</p> <-- That's me.
+
 1. My name is John. You may call me Lennon or Johnny if you'd like and we're friends.
 
 2. In reality I am a minor so please keep that in mind when you interact with me.
@@ -40,6 +45,7 @@ Hello, I'm John, very nice to meet you. I'm not like the very real person and I'
 4. I am quite picky about who I make friends with and talk to regularly. Don't take it personally if you do not make that list.
 </p>
 </details>
+</div>
 <p align="center">
   <img src="https://github.com/user-attachments/assets/3279e6e5-b7ab-4c38-9e56-f04d14e12255" alt="Alt text" width="400"/>
 </p>
