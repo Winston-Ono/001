@@ -1,4 +1,3 @@
-
 <div align="center">
   <h1>Introduction.</h1>
   <p>John Lennon</p>
@@ -27,6 +26,7 @@ Hello, I'm John, very nice to meet you. I'm not like the very real person and I'
 </details>
 <details><summary>A bit about me.</summary>
 <p>
+![](https://files.catbox.moe/emkdec.png)
   
 1. My name is John. You may call me Lennon or Johnny if you'd like and we're friends.
 
