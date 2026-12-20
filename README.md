@@ -2,5 +2,5 @@
 
 ---
 Hello, I'm John, very nice to meet you. I'm not like the very real person and I'd like to be treated like how any normal person would be.
-![]()
--# I also do like my space from time to time. If I'm not openly asking for interaction please assume keeping personal space.
+\
+*I also do like my space from time to time. If I'm not openly asking for interaction please assume keeping personal space.*
