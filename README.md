@@ -6,7 +6,6 @@
 <p align="center">
   <img src="https://pub-78c2c7ab4e714dec801dcb2090634269.r2.dev/library/8805fab39203406494511c235ef21324.png" alt="Alt text" width="400"/>
 <img src="https://pub-78c2c7ab4e714dec801dcb2090634269.r2.dev/library/6d2616a7ac2c4adf816fd3fa2b88fdcb.png" alt="Alt text" width="400"/>
-<img src="https://pub-78c2c7ab4e714dec801dcb2090634269.r2.dev/library/891003a8f77d4ab3b6b6374375a35ce4.gif" alt="Alt text" width="400"/>
 </p>
 
 ---
