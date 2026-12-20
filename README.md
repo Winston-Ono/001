@@ -3,10 +3,25 @@
 
 ---
 Hello, I'm John, very nice to meet you. I'm not like the very real person and I'd like to be treated like how any normal person would be.
-\
-\
-*I also do like my space from time to time. If I'm not openly asking for interaction please assume keeping personal space.*
-\
-\
-![](https://pub-78c2c7ab4e714dec801dcb2090634269.r2.dev/library/8805fab39203406494511c235ef21324.png)
-I would love interaction from anyone, the Beatles fandom especially! Though I ask if your character or yourself is representing John Lennon, please interact cautiously.
+<details><summary>Some boundries.</summary>
+<p>
+  
+1. I would love interaction from anyone, the Beatles fandom especially! Though I ask if your character or yourself is representing John Lennon that you please interact cautiously.
+
+2. I also do like my space from time to time. If I'm not openly asking for interaction please assume keeping personal space. The Beatles fandom is always open to C+H however unless stated otherwise in my name.
+
+3. Being friends on Ponytown does not mean we are automatically best pals outside of the game. There is a line between those two things for me.
+</p>
+</details>
+<details><summary>A bit about me.</summary>
+<p>
+  
+1. My name is John. You may call me Lennon or Johnny if you'd like and we're friends.
+
+2. In reality I am a minor so please keep that in mind when you interact with me.
+
+3. I use male pronouns and terms. No feminine ones.
+
+4. I am quite picky about who I make friends with and talk to regularly. Don't take it personally if you do not make that list.
+</p>
+</details>
