@@ -6,6 +6,7 @@
 <p align="center">
   <img src="https://pub-78c2c7ab4e714dec801dcb2090634269.r2.dev/library/8805fab39203406494511c235ef21324.png" alt="Alt text" width="400"/>
 <img src="https://pub-78c2c7ab4e714dec801dcb2090634269.r2.dev/library/6d2616a7ac2c4adf816fd3fa2b88fdcb.png" alt="Alt text" width="400"/>
+<img src="https://pub-78c2c7ab4e714dec801dcb2090634269.r2.dev/library/891003a8f77d4ab3b6b6374375a35ce4.gif" alt="Alt text" width="400"/>
 </p>
 
 ---
@@ -37,4 +38,4 @@ Hello, I'm John, very nice to meet you. I'm not like the very real person and I'
 4. I am quite picky about who I make friends with and talk to regularly. Don't take it personally if you do not make that list.
 </p>
 </details>
-</div>
+</div><img width="830" height="492" alt="1000027957" src="https://github.com/user-attachments/assets/3279e6e5-b7ab-4c38-9e56-f04d14e12255" />
