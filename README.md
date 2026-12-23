@@ -32,7 +32,7 @@ Hello, I'm John, very nice to meet you. I'm not like the very real person and I'
 <div align="center">
 <details><summary>A bit about me.</summary>
 <p>
-<p align="left">
+<p align="center">
 <img src="https://files.catbox.moe/emkdec.png" width="200" height="200"/>
 </p>
 
