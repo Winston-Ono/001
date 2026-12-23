@@ -33,7 +33,7 @@ Hello, I'm John, very nice to meet you. I'm not like the very real person and I'
 <details><summary>A bit about me.</summary>
 <p>
 <p align="left">
-<img src="https://files.catbox.moe/emkdec.png"/>
+<img src="https://files.catbox.moe/emkdec.png" width="500" height="500"/>
 </p>
 
 1. My name is John. You may call me Lennon or Johnny if you'd like and we're friends.
@@ -43,6 +43,8 @@ Hello, I'm John, very nice to meet you. I'm not like the very real person and I'
 3. I use male pronouns and terms. No feminine ones.
 
 4. I am quite picky about who I make friends with and talk to regularly. Don't take it personally if you do not make that list.
+
+5. I can be dry or blunt when typing but I can also be expressive. It's a 50/50.
 ㅤ
 </p>
 </details>
